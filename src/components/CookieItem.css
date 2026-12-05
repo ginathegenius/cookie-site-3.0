@@ -2,6 +2,13 @@
     height: 200px;
     object-fit: cover;
 } 
+.cookie-image-placeholder {
+    align-items: center;
+    background-color: #f2e8cf;
+    color: #6c757d;
+    display: flex;
+    justify-content: center;
+}
 .allergies {
     font-style: italic;
     color: gray;
