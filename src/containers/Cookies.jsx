@@ -12,7 +12,8 @@ export default function Cookies() {
   const [yearFilters, setyearFilters] = useState({
     2023: false,
     2024: false,
-    2025: true
+    2025: false,
+    2026: true
   });  
   const [allergyFilters, setAllergyFilters] = useState({
     alcohol: false,

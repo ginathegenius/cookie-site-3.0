@@ -2,6 +2,13 @@
     height: 200px; /* Set a fixed height for the images */
     object-fit: cover; /* Maintain aspect ratio and crop the image */
 } 
+.cookie-image-placeholder {
+    align-items: center;
+    background-color: #f2e8cf;
+    color: #6c757d;
+    display: flex;
+    justify-content: center;
+}
 .allergies {
     font-style: italic;
     color: gray;

@@ -16,7 +16,13 @@ export default function CookieItem({cookies, upvotes, onUpvote}) {
         {cookies.map((object, index) => (
           <Col key={index} className="cookie-col">
           <Card className="card-height cookie-card">
-            <Card.Img variant="top" src={object.imagePath} className="cookie-card-img"/>
+            {object.imagePath ? (
+              <Card.Img variant="top" src={object.imagePath} className="cookie-card-img" alt={object.name}/>
+            ) : (
+              <div className="cookie-card-img cookie-image-placeholder" role="img" aria-label={`${object.name} image coming soon`}>
+                Image coming soon
+              </div>
+            )}
             <Card.Body>
                 <Card.Title className="h6">{object.name}</Card.Title>
                 <Card.Text>
